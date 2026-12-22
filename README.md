@@ -1,6 +1,6 @@
 # Hi, I'm Vanshdeep! 👋
 
-### 🚀 3rd Year CSE-AI Student | Aspiring AI Engineer
+### 🚀 Final-Year B.Tech CSE-AI Student | Aspiring AI Engineer
 I am a B.Tech student at **Gautam Buddha University** specializing in Artificial Intelligence. I am passionate about building data-driven applications and exploring the intersection of AI and high-performance engineering.
 
 ---
